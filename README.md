@@ -21,8 +21,7 @@
 
 <p align="center">
 <a href="https://sunil3d-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio%20🌐 
--0A0A0A?style=for-the-badge&logo=vercel&logoColor=00F5FF&labelColor=000000"/>
+  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio%20🌐-0A0A0A?style=for-the-badge&logo=vercel&logoColor=00F5FF&labelColor=000000"/>
 </a>
 </p>
 
@@ -38,7 +37,7 @@
 
 ---
 
-<h5 align="center"> 🌈 Tech Stack</h5>
+<h5 align="center"> What I Do Best ⚡</h5>
 
 
 <p align="center">
@@ -49,7 +48,7 @@
 
 ---
 
- <h5 align="center">🌐 Connect With Me </h5>
+ <h5 align="center"> Connect With Me 🌐</h5>
  
 
 <p align="center">
@@ -80,7 +79,7 @@
 ---
 
 
-<h6 align=>Profile Visitors 👀</h6>
+<h6 align="center">Profile Visitors 👀</h6>
 
 
 <p align="center">
