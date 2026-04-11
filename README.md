@@ -29,12 +29,11 @@
 
 ---
 
-<h4 align="center"> 🔥 Live Projects</h4>
 
 
 <p align="center">
 <a href="https://sunil3d-portfolio.vercel.app/projects.html">
-  <img src="https://img.shields.io/badge/🚀%20Explore%20Projects-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=00F5FF&labelColor=000000"/>
+  <img src="https://img.shields.io/badge/🚀%20Explore%20My%20Work-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=00F5FF&labelColor=000000"/>
 </a>
 </p>
 
